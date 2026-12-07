@@ -1179,7 +1179,7 @@ h3 {
   }
 }
 
-@media (max-width: 520px) {
+@media (max-width: 560px) {
   .site-header {
     width: calc(100% - 20px);
     margin-top: 10px;
@@ -1199,6 +1199,9 @@ h3 {
     padding-top: 8.5rem;
   }
 
+}
+
+@media (max-width: 520px) {
   .hero {
     padding-inline: 0.75rem;
   }
