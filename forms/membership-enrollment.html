@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Membership Plan Enrollment Form | MJ Accounting</title>
+  <link rel="stylesheet" href="../styles.css?v=20261213">
+  <script defer src="../assets/pdf-lib.min.js"></script>
+  <script defer src="membership-enrollment.js"></script>
+</head>
+<body>
+<main class="enrollment-page">
+  <nav aria-label="Navigation">
+    <a href="../index.html">Back to MJ Accounting</a>
+    <a href="inscripcion-membresia.html" lang="es">Español</a>
+  </nav>
+  <h1>Membership Plan Enrollment Form</h1>
+  <p>Complete and sign the form online, save your one-page PDF, then upload it through our secure portal.</p>
+  <p>Arrange card or ACH authorization separately with the office.</p>
+  <form class="enrollment-form" data-pdf="../documents/membership-enrollment-form.pdf?v=20261213" hidden>
+    <div class="enrollment-fields">
+      <label>Full name<input name="name" autocomplete="name" maxlength="56" required></label>
+<label>Business name (if applicable)<input name="business" autocomplete="organization" maxlength="56"></label>
+<label class="wide">Address<input name="address" autocomplete="street-address" maxlength="100" required></label>
+<label>Phone number<input name="phone" type="tel" autocomplete="tel" maxlength="32" required></label>
+<label>Email address<input name="email" type="email" autocomplete="email" maxlength="56" required></label>
+<label class="wide">Selected plan (or specify other)<select name="plan" required><option value="">Select an option</option><option>Essential Tax Support Plan - $40/month</option><option>Self-Employed Tax Support Plan - $100/month</option><option>Bookkeeping Essentials Plan - starting at $200/month</option><option>Bookkeeping + Self-Employed Tax Support Plan - $300/month</option><option>Other</option></select></label>
+<label class="wide" id="other-plan" hidden>Specify your plan<input name="other" maxlength="80" disabled></label>
+<label class="wide">Preferred payment method<select name="payment" required><option value="">Select an option</option><option>Credit or debit card</option><option>ACH bank draft</option><option>Zelle on due date</option><option>Cash App on due date</option></select></label>
+<label>Preferred monthly due day (1-31)<input name="due" type="number" min="1" max="31" required></label>
+<label>Plan start date<input name="start" type="date" required></label>
+    </div>
+    <h2>Membership terms</h2>
+    <ul><li>I authorize MJ Accounting &amp; Professional Services Corp to process monthly payments using the selected method and due date, after completing any separate payment authorization.</li>
+<li>Membership can be cancelled by submitting a cancellation form. Services remain active until the last day of the last paid month.</li>
+<li>Upon cancellation, any available account credit may be used only toward the next tax season’s return.</li>
+<li>Prior-year returns not prepared by MJ Accounting &amp; Professional Services Corp are charged at the full preparation cost, even with an active membership.</li>
+<li>Zelle or Cash App payments must be submitted by the selected monthly due date.</li></ul>
+    <label class="enrollment-agreement"><input name="agreement" type="checkbox" required> I agree to the membership terms and consent to sign electronically.</label>
+    <div class="enrollment-fields">
+      <label>Client signature (type full name)<input name="signature" maxlength="56" required></label>
+<label>Date signed<input name="signed" type="date" required></label>
+    </div>
+    <div class="enrollment-actions">
+      <button class="icon-button" type="submit">Save completed PDF</button>
+      <a class="icon-button fee-button" href="https://www.dropbox.com/request/mspmssllsipw79rgqv92" target="_blank" rel="noopener noreferrer">Open secure upload portal</a>
+    </div>
+    <p class="enrollment-status" role="status" aria-live="polite"></p>
+  </form>
+  <p class="enrollment-fallback"><a href="../documents/membership-enrollment-form.pdf?v=20261213">Open the one-page fillable PDF</a> · <a href="https://www.dropbox.com/request/mspmssllsipw79rgqv92">Secure upload portal</a></p>
+</main>
+</body>
+</html>
