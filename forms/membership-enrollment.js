@@ -55,4 +55,8 @@ if (window.PDFLib) {
   });
 
   enrollment.hidden = false;
+  submit.disabled = false;
+} else if (document.documentElement.lang === 'es') {
+  enrollment.querySelector('.enrollment-status').textContent =
+    'No se pudo cargar la opción para guardar. Vuelva a cargar esta página para intentarlo de nuevo.';
 }

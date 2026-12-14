@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Formulario de inscripción de membresía | MJ Accounting</title>
   <link rel="stylesheet" href="../styles.css?v=20261213">
-  <script defer src="../assets/pdf-lib.min.js"></script>
-  <script defer src="membership-enrollment.js"></script>
+  <script defer src="/assets/pdf-lib.min.js"></script>
+  <script defer src="/forms/membership-enrollment.js?v=inscripcion-en-linea"></script>
 </head>
 <body>
 <main class="enrollment-page">
@@ -17,7 +17,7 @@
   <h1>Formulario de inscripción de membresía</h1>
   <p>Complete y firme el formulario en línea, guarde el PDF de una página y súbalo a nuestro portal seguro.</p>
   <p>Coordine por separado con la oficina la autorización de tarjeta o ACH.</p>
-  <form class="enrollment-form" data-pdf="../documents/formulario-inscripcion-membresia.pdf?v=20261213" hidden>
+  <form class="enrollment-form" data-pdf="/documents/formulario-inscripcion-membresia.pdf?v=20261213">
     <div class="enrollment-fields">
       <label>Nombre completo<input name="name" autocomplete="name" maxlength="56" required></label>
 <label>Nombre del negocio (si aplica)<input name="business" autocomplete="organization" maxlength="56"></label>
@@ -42,12 +42,16 @@
 <label>Fecha de firma<input name="signed" type="date" required></label>
     </div>
     <div class="enrollment-actions">
-      <button class="icon-button" type="submit">Guardar PDF completo</button>
+      <button class="icon-button" type="submit" disabled>Guardar formulario completado</button>
       <a class="icon-button fee-button" href="https://www.dropbox.com/request/mspmssllsipw79rgqv92" target="_blank" rel="noopener noreferrer">Abrir el portal seguro</a>
     </div>
     <p class="enrollment-status" role="status" aria-live="polite"></p>
   </form>
-  <p class="enrollment-fallback"><a href="../documents/formulario-inscripcion-membresia.pdf?v=20261213">Abrir el PDF rellenable de una página</a> · <a href="https://www.dropbox.com/request/mspmssllsipw79rgqv92">Portal seguro de documentos</a></p>
+  <noscript><p>Para guardar el formulario completado, abra esta página en un navegador con JavaScript habilitado.</p></noscript>
+  <details class="enrollment-fallback">
+    <summary>¿Tiene problemas para guardar el formulario?</summary>
+    <p><a href="/documents/formulario-inscripcion-membresia.pdf?v=20261213">Abrir el PDF rellenable de una página</a> · <a href="https://www.dropbox.com/request/mspmssllsipw79rgqv92">Portal seguro de documentos</a></p>
+  </details>
 </main>
 </body>
 </html>
